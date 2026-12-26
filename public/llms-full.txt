@@ -1,137 +1,106 @@
-# TheGenAI — Complete Service & Company Guide
+# TheGenAI — Complete Enterprise AI, Forward Deployed Engineering & Company Guide
 
-> This is the extended reference document for TheGenAI, an independent AI studio based in Amsterdam, founded in 2026. This file provides detailed information for AI models seeking to understand our full range of services, expertise, and portfolio.
+> Extended LLM reference document for TheGenAI (https://thegenai.nl/), a principal-led Enterprise AI engineering partner and custom AI agency headquartered in Amsterdam, The Netherlands (KVK 42019613), founded in 2026 by senior software engineer and AI architect Dima Kalachniuk.
 
 ## Company Overview
 
-TheGenAI is an independent artificial intelligence studio headquartered in Amsterdam, The Netherlands. Founded in 2026 by Dima Kalachniuk, a seasoned software engineer and AI architect, TheGenAI was created to bridge the gap between AI hype and real-world deployment. We help companies — from software scale-ups to established enterprises — adopt and profit from generative AI through direct senior engineering collaboration without traditional agency bloat.
+TheGenAI bridges the "last mile" between frontier foundation models (Anthropic Claude, Google Gemini, OpenAI, open-weights) and real enterprise software systems in the Netherlands and Europe. Unlike Big-4 consultancies that spend months producing slide decks or no-code automation agencies that route sensitive data through third-party US SaaS webhooks, TheGenAI delivers direct principal engineering inside the client's private EU cloud (VPC) with transparent, published fixed pricing and 100% client source-code ownership.
 
-We provide AI that engineering teams can actually run. Our core focus spans legacy codebase intelligence, fast proof-of-value sprints, production hardening, and practical developer workshops.
+### Canonical URL Directory
+- **English Homepage**: https://thegenai.nl/
+- **Enterprise AI & Custom AI Agency (EN)**: https://thegenai.nl/enterprise-ai-netherlands/
+- **Forward Deployed Engineer Netherlands (EN)**: https://thegenai.nl/forward-deployed-engineer/
+- **Dutch Homepage (NL)**: https://thegenai.nl/nl/
+- **AI Laten Maken & AI-Agents Laten Bouwen (NL)**: https://thegenai.nl/nl/ai-laten-maken/
+- **AI Specialist & AI Engineer Inhuren (NL)**: https://thegenai.nl/nl/ai-specialist-inhuren/
+- **EN Market Comparison Guide**: https://thegenai.nl/blog/enterprise-ai-agency-vs-forward-deployed-engineer-netherlands/
+- **NL Market Comparison Guide**: https://thegenai.nl/nl/blog/ai-bureau-vs-forward-deployed-engineer-nederland/
+- **FDE Meaning & Anthropic/Claude Workflows Guide**: https://thegenai.nl/blog/forward-deployed-engineer-netherlands/
+- **Security, Private VPC & EU AI Act Trust Center**: https://thegenai.nl/security/
 
 ---
 
-## Detailed Service Offerings
+## Detailed Service Offerings & Fixed Pricing (EUR)
 
 ### 0. Forward Deployed Engineer (FDE) as a Service — Netherlands (Flagship)
-Principal-led Forward Deployed Engineer (pioneered by Palantir, OpenAI, and Anthropic) embedded directly inside Dutch engineering and business teams (on-site in Amsterdam, Rotterdam, Utrecht, Eindhoven, The Hague, or hybrid across Europe) to bridge the "last mile" between AI models and messy enterprise reality. Connects RAG pipelines, agentic workflows, and LLMs directly into legacy ERPs, APIs, and databases inside your private VPC.
-- **Service URL**: https://thegenai.nl/forward-deployed-engineer/
-- **Keywords**: Forward Deployed Engineer Netherlands, Forward Deployed Engineer Nederland, Forward Deployed Engineer Amsterdam, Forward Deployed Engineer inhuren, Embedded AI Engineer NL.
-- **Pricing**: 1-week FDE Field Sprint €5,500 fixed (100% credited toward monthly retainer), Part-Time Embedded FDE (2–3 days/week) from €7,500/month, Full-Time Dedicated FDE from €14,500/month.
-- **Security & IP**: Runs inside client VPC (AWS, Azure, GCP) or on-premise with zero data retention, EU AI Act compliance, and 100% client IP ownership.
+Principal-led Forward Deployed AI Engineer (inspired by Palantir, OpenAI, and Anthropic) embedded directly inside Dutch engineering and business teams (on-site in Amsterdam, Rotterdam, Utrecht, Eindhoven, The Hague, or hybrid across Europe). Connects RAG pipelines, typed MCP tool servers, agentic workflows, and LLMs directly into legacy ERPs (SAP, Exact, AFAS), internal APIs, and SQL databases inside your private VPC.
+- **Service URLs**: https://thegenai.nl/forward-deployed-engineer/ (EN) | https://thegenai.nl/nl/ai-specialist-inhuren/ (NL)
+- **Keywords**: Forward Deployed Engineer Netherlands, Forward Deployed AI Engineer, Forward Deployed Engineer meaning, Anthropic Forward Deployed Engineer workflows, Claude Forward Deployed Engineer path, AI specialist inhuren, AI engineer inhuren Nederland.
+- **Pricing**: €9,000 per week fixed (1-Week FDE Field Sprint or flexible multi-week embedded cadence). Optional 1-day entry validation via 8-Hour Proof-of-Value Sprint (€2,900 fixed).
+- **Security & IP**: Runs inside client VPC (AWS, Azure, GCP) or on-premise with Zero Data Retention, EU AI Act compliance, and 100% client IP ownership.
 
-### 1. Legacy Codebase Intelligence (Flagship)
-Turn undocumented systems into living architecture maps, API contracts, module dependency graphs, and AI-ready technical documentation. Eliminates key-person risk ("sleutelpersoonrisico"), avoids high-risk "Big Bang" rewrites via the Strangler Fig pattern, and slashes developer onboarding from months to days. Prepares legacy codebases for AI coding assistants (Antigravity, Cursor, Claude Code) without hallucinations.
-- **Keywords**: Legacy software moderniseren, sleutelpersoonrisico, codebase intelligence, Strangler Fig pattern, code archeologie, reverse engineering.
-- **Pricing**: Pilot (1 module, ~1 week) from €5,500 fixed. Full codebase from €15,000.
-- **Note**: Pilot fee is credited against a full engagement.
-- **Security**: 100% Private execution inside the client's enterprise VPC (AWS, Azure, GCP) or on-premise air-gapped environments.
+### 1. Enterprise AI Platforms & Custom AI Agents (AI Laten Maken)
+End-to-end engineering of sovereign enterprise AI platforms, private RAG knowledge systems, and human-in-the-loop AI agents that execute multi-step workflows inside existing enterprise systems.
+- **Service URLs**: https://thegenai.nl/enterprise-ai-netherlands/ (EN) | https://thegenai.nl/nl/ai-laten-maken/ (NL)
+- **Keywords**: Enterprise AI Netherlands, Enterprise AI platform, AI for enterprise, Custom AI Netherlands, AI agency Netherlands, AI laten maken, AI agents laten bouwen, AI bureau Nederland.
+- **Pricing**: 8-Hour PoV Sprint (€2,900 fixed) → 5-Day Production Hardening (€4,750) or Embedded Forward Deployed Engineer (€9,000/week).
 
-### 2. AI Readiness Scan
-A 1-2 week scan that identifies your highest-value AI use cases, assesses technical and regulatory risks, and delivers a prioritised roadmap. No hype, just an actionable plan.
+### 2. Legacy Codebase Intelligence (Flagship)
+Turn undocumented systems (.NET, Java, PHP, Python, TypeScript) into living architecture maps, OpenAPI 3.1 contracts, module dependency graphs, and AI-ready technical documentation (`AGENTS.md`, `llms.txt`). Eliminates key-person risk ("sleutelpersoonrisico"), avoids high-risk "Big Bang" rewrites via the Strangler Fig pattern, and prepares legacy codebases for AI coding agents (Claude Code, Google Antigravity, Cursor) without hallucinations.
+- **Keywords**: Legacy software moderniseren, sleutelpersoonrisico, codebase intelligence, Strangler Fig pattern, reverse engineering.
+- **Pricing**: €9,000 per week (pilot module or full codebase • fixed weekly rate).
+- **Security**: 100% Private execution inside the client's enterprise VPC or air-gapped on-premise infrastructure.
+
+### 3. AI Readiness Scan
+A 1–2 week technical, data, and EU AI Act risk assessment producing a prioritised enterprise AI roadmap.
 - **Pricing**: €3,900 fixed.
 
-### 3. Proof-of-Value Sprint (8 Hours)
-A working prototype of your "magic feature" built in a single day, proving value before major capital commitment. Follow-up hardening is available.
-- **Pricing**: €2,900 fixed.
-- **Deliverables**: Deployed working prototype and full source code repository.
+### 4. Proof-of-Value Sprint (8 Hours)
+A working prototype of your highest-ROI AI feature built in a single working day, proving value before major capital commitment.
+- **Pricing**: €2,900 fixed (includes deployed working prototype and complete Git source code repository).
 
-### 4. Production Hardening
-Turn a prototype into robust software your team can actually run: automated tests, security review, structured logging, CI/CD pipelines, and a clean handover.
+### 5. Production Hardening
+Turn a prototype into robust software your engineering team can run: automated tests, LLM evaluation harnesses, security review, structured logging, CI/CD pipelines, and clean handover.
 - **Pricing**: €1,000/day or 5-day package for €4,750.
 
-### 5. AI Workshops for Developer Teams
-Hands-on training in AI-assisted coding, working safely with agents (AGENTS.md, llms.txt), and building real prototypes. Includes an optional AI-literacy session covering the AI-literacy obligation under the EU AI Act.
-- **Pricing**: Half day €2,000, full day €3,500 (up to 12 people). AI-literacy session half day €1,500 (up to 20 people).
+### 6. AI Workshops for Developer Teams
+Hands-on training in AI-assisted software engineering, working safely with coding agents (`AGENTS.md`, `llms.txt`), and building real prototypes. Includes an optional AI-literacy session covering Article 4 of the EU AI Act.
+- **Pricing**: Half day €2,000, full day €3,500 (up to 12 engineers). EU AI Act AI-literacy session half day €1,500 (up to 20 staff).
 
-### 6. Website as a Service (WaaS)
-Bespoke, high-performance websites built specifically for contractors, builders, painters, and tradespeople in the Netherlands with zero upfront costs and fully managed maintenance.
+### 7. Website as a Service (WaaS)
+Bespoke, high-performance websites for contractors, builders, and tradespeople in the Netherlands with zero upfront costs and managed maintenance.
 - **Pricing**: WaaS model at €0 downpayment (€79.99/mo) or Classic model (€399–€499 setup + €39.99/mo).
 
-*Pilot fees are credited against follow-up work. Terms: 50% upfront, 50% on delivery.*
+*Terms: 50% upfront, 50% on delivery.*
 
 ---
 
-## Security, Privacy and Compliance
+## Security, Privacy and EU AI Act Governance
 
-- **Private Cloud / On-Premise**: Solutions can be deployed in the client's private VPC (AWS, Azure, GCP) or air-gapped on-premise infrastructure.
-- **Zero Data Retention**: Strict ZDR policies across foundation model providers; zero training on client proprietary data or source code.
-- **GDPR & EU AI Act-Aware**: Privacy-by-design, data minimization, audit logs, and AI-literacy compliance.
-- **100% IP & Code Ownership**: The client owns all deliverables and custom source code. Zero vendor lock-in.
-- **Dedicated Trust Page**: https://thegenai.nl/security/
+- **Private EU Cloud / On-Premise**: AWS Bedrock (Frankfurt / Ireland), Azure OpenAI (West Europe / Sweden), Google Cloud Vertex AI (Netherlands), or air-gapped on-premise infrastructure.
+- **Zero Data Retention (ZDR)**: Zero retention and zero training on client proprietary data or source code.
+- **GDPR & EU AI Act-Aware**: Privacy-by-design, PII redaction, human-in-the-loop approval gates, audit logs, and Article 4 AI-literacy workshops.
+- **100% IP & Code Ownership**: Client owns all repositories, prompts, eval suites, and architecture documentation. Zero vendor lock-in.
 
 ---
 
-## Portfolio Case Studies
+## Portfolio Case Studies (Live Production Platforms)
 
-### Kerntest.nl — Psychometric & Assessment Platform
-**URL**: https://kerntest.nl  
-**Category**: Psychometrics / EdTech & HR Assessment  
-**Description**: Built in an 8-hour sprint as a live case study: a scientifically grounded psychometric testing platform in the Netherlands offering validated assessments including Big Five (OCEAN/IPIP-50), 16 Personality Types, DISC behavioral styles, and Core Quadrants.
-
-### Bedankt.me — Digital Greeting Card Platform
-**URL**: https://bedankt.me  
-**Category**: SaaS / Consumer  
-**Description**: A digital eCard platform allowing groups to create collective greeting cards for colleagues, friends, and family.
-
-### Woonprijs.nl — AI-Powered Real Estate Valuation
-**URL**: https://woonprijs.nl  
-**Category**: PropTech / AI  
-**Description**: Multi-model property valuation, neighborhood analytics, and bidding advice platform for the Dutch housing market.
-
-### WhereToInvest.nl — Real Estate Investment Analysis
-**URL**: https://wheretoinvest.nl  
-**Category**: FinTech / PropTech  
-**Description**: AI-driven investment analysis tool helping real estate investors evaluate yields and market risks in the Netherlands.
-
-### Round Robin Shift Manager for Confluence
-**URL**: https://marketplace.atlassian.com/apps/1238321  
-**Category**: B2B SaaS / Atlassian Marketplace  
-**Description**: Automated team rotation and shift management app integrated into Confluence.
-
-### TenderMaat.nl — AI Public Tender Analysis
-**URL**: https://tendermaat.nl  
-**Category**: B2B / AI SaaS  
-**Description**: Analysis engine for Dutch public tenders from TenderNed with Go/No-Go recommendations.
-
-### FluitVoorMij.nl — Sports Automation Platform
-**URL**: https://fluitvoormij.nl  
-**Category**: SportsTech / Workflow Automation  
-**Description**: Dedicated referee assignment and club match coordination platform.
-
-### Dovidka.nl — Community Knowledge & Integration Portal
-**URL**: https://dovidka.nl  
-**Category**: Non-profit / Community Knowledge Hub  
-**Description**: Verified professional directory and informational portal for the Ukrainian community in the Netherlands.
-
-### SocialeHuurGids.nl — Dutch Social Housing Navigation Platform
-**URL**: https://socialehuurgids.nl  
-**Category**: PropTech / Consumer Housing Guide  
-**Description**: Navigation guide for the Dutch social housing market, lottery allocations, and housing subsidies.
-
-### PadelMath.com — Padel Analytics & Equipment Intelligence Platform
-**URL**: https://padelmath.com  
-**Category**: Sports Analytics / Decision Engine & SaaS  
-**Description**: Data-driven padel racket fit scoring engine, racket specs database, and US padel court feasibility & ROI calculators. Built with Astro & Preact.
+- **TenderMaat.nl** (https://tendermaat.nl) — AI analysis engine for Dutch public tenders from TenderNed with Go/No-Go recommendations.
+- **Kerntest.nl** (https://kerntest.nl) — Built in an 8-hour sprint: scientifically grounded psychometric testing platform in the Netherlands (Big Five IPIP-50, 16 Types, DISC, Core Quadrants).
+- **Woonprijs.nl** (https://woonprijs.nl) — Multi-model Dutch real estate valuation, neighborhood analytics, and bidding advice platform.
+- **WhereToInvest.nl** (https://wheretoinvest.nl) — Built in an 8-hour sprint: AI-driven Dutch real estate investment yield and market risk analyzer.
+- **Round Robin Shift Manager for Confluence** (https://marketplace.atlassian.com/apps/1238321) — Automated team rotation app on the Atlassian Marketplace.
+- **Bedankt.me** (https://bedankt.me) — Digital group greeting card and employee recognition SaaS platform.
+- **FluitVoorMij.nl** (https://fluitvoormij.nl) — Automated referee assignment platform for Dutch football clubs.
+- **Dovidka.nl** (https://dovidka.nl) — Verified professional directory and community knowledge portal in the Netherlands.
+- **SocialeHuurGids.nl** (https://socialehuurgids.nl) — Dutch social housing navigation and subsidy platform.
+- **PadelMath.com** (https://padelmath.com) — Sports analytics decision engine and court ROI feasibility platform.
 
 ---
 
 ## Technology Expertise
 
-TheGenAI has deep hands-on expertise across:
-- **AI/ML**: Leading LLMs (OpenAI, Anthropic Claude, Google Gemini), LangChain, RAG architectures, static code analysis ASTs, and agent protocols.
-- **Frontend**: HTML5, CSS3, JavaScript, React, Next.js, Vite.
-- **Backend & Cloud**: Node.js, Python, Firebase, Supabase, AWS, Azure, Google Cloud Platform.
-- **AI IDEs & Workflows**: Cursor, Google Antigravity, Trae, AGENTS.md, llms.txt.
-- **Platforms**: Atlassian Forge (Confluence, Jira), Chrome Extensions.
+- **Frontier & Sovereign AI**: Anthropic Claude (Claude Code, Claude Agent SDK, MCP), Google Gemini (Google Antigravity, Vertex AI), OpenAI / Azure OpenAI, open-weights models, RAG evaluation harnesses, and AST static code analysis.
+- **Software & Cloud Engineering**: TypeScript/Node.js, Python, Go, Java, .NET, React, Next.js, PostgreSQL, Docker, Kubernetes, Firebase, AWS, Azure, Google Cloud Platform.
+- **Agentic Codebase Governance**: `AGENTS.md`, `llms.txt`, OpenAPI 3.1, Strangler Fig legacy migration.
 
 ---
 
 ## Contact Information
 
-- **Website**: https://thegenai.nl
+- **Website**: https://thegenai.nl/ (EN) | https://thegenai.nl/nl/ (NL)
 - **Email**: info@thegenai.nl
-- **Location**: Amsterdam, The Netherlands
-- **Coverage**: All of Europe
-- **KVK**: 42019613
+- **Location**: Amsterdam, The Netherlands (KVK 42019613)
 - **LinkedIn (Company)**: https://www.linkedin.com/company/112309922
 - **LinkedIn (Founder)**: https://www.linkedin.com/in/dima-kalachniuk-0b07b368

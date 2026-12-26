@@ -2,12 +2,12 @@
 const translations = {
     en: {
         // Meta tags
-        'page-title': 'TheGenAI — AI That Your Engineering Team Can Actually Run | Netherlands',
-        'page-description': 'AI that your engineering team can actually run. Legacy codebase intelligence, 8-hour proof-of-value sprints, and hands-on developer training for Dutch software companies.',
-        'og-title': 'TheGenAI — AI That Your Engineering Team Can Actually Run | Netherlands',
-        'og-description': 'AI that your engineering team can actually run. Legacy codebase intelligence, 8-hour proof-of-value sprints, and hands-on developer training for Dutch software companies.',
-        'twitter-title': 'TheGenAI — AI That Your Engineering Team Can Actually Run | Netherlands',
-        'twitter-description': 'AI that your engineering team can actually run. Legacy codebase intelligence, 8-hour proof-of-value sprints, and hands-on developer training for Dutch software companies.',
+        'page-title': 'TheGenAI — Enterprise AI Engineering, Custom AI Agency & Forward Deployed Engineers | Amsterdam, Netherlands',
+        'page-description': 'Enterprise AI engineering and custom AI partner in Amsterdam, Netherlands. Embed a principal Forward Deployed AI Engineer, modernize legacy codebases, or ship a working AI prototype in an 8-hour proof-of-value sprint.',
+        'og-title': 'TheGenAI — Enterprise AI Engineering, Custom AI Agency & Forward Deployed Engineers | Netherlands',
+        'og-description': 'Enterprise AI engineering and custom AI partner in Amsterdam. Forward Deployed AI Engineers, legacy codebase intelligence, and 8-hour proof-of-value sprints in your private VPC.',
+        'twitter-title': 'TheGenAI — Enterprise AI Engineering, Custom AI Agency & Forward Deployed Engineers | Netherlands',
+        'twitter-description': 'Enterprise AI engineering and custom AI partner in Amsterdam. Forward Deployed AI Engineers, legacy codebase intelligence, and 8-hour proof-of-value sprints.',
 
         // Navigation
         'nav.home': 'Home',
@@ -21,10 +21,11 @@ const translations = {
         'nav.cta': 'Book a Sprint',
 
         // Hero section
-        'hero.badge': 'Independent AI Studio • Amsterdam, Netherlands',
+        'hero.badge': 'Enterprise AI Engineering & Custom AI Partner • Amsterdam, Netherlands',
         'hero.title': 'AI that your engineering team can <span class="hero-highlight">actually run</span>',
-        'hero.subtitle': 'Legacy codebase intelligence, <span class="hero-accent">8-hour proof-of-value sprints</span>, and hands-on developer training for Dutch software companies.',
+        'hero.subtitle': 'Embedded Forward Deployed AI Engineers, legacy codebase intelligence, and <span class="hero-accent">8-hour proof-of-value sprints</span> for Dutch enterprises and software companies.',
         'hero.btn.cta': 'Book a Sprint',
+        'hero.btn.enterprise': 'Enterprise AI',
         'hero.btn.explore': 'Explore Solutions',
         'hero.btn.portfolio': 'View Portfolio',
         'hero.trust.metric1': '50+ AI Sprints Delivered',
@@ -288,18 +289,21 @@ const translations = {
         'services.fde.note': 'Embedded on-site NL & Remote EU • 100% IP ownership',
         'services.fde.cta': 'Explore FDE Service',
 
-        // Blog: Forward Deployed Engineer
+        // Blog: Comparison Guide & Forward Deployed Engineer
+        'blog.compare.category': 'Enterprise AI Guide • Netherlands',
+        'blog.compare.title': 'Enterprise AI Consultancy vs. AI Agency vs. Forward Deployed Engineer in the Netherlands (2027 Rates & Comparison)',
+        'blog.compare.description': 'How Dutch enterprises evaluate Big-4 consultancies, boutique AI bureaus, freelance AI engineers, and embedded Forward Deployed Engineers — with transparent published EUR pricing, VPC security, and IP ownership compared.',
         'blog.fde.category': 'Forward Deployed Engineering • NL',
-        'blog.fde.title': 'What Is a Forward Deployed Engineer (FDE) — And Why Dutch Companies Hire Them Instead of AI Agencies',
+        'blog.fde.title': 'What Is a Forward Deployed Engineer (FDE) — Meaning, Anthropic/Claude Workflows & Why Dutch Companies Hire Them',
         'blog.fde.description': 'Pioneered by Palantir and scaled by OpenAI and Anthropic, the Forward Deployed Engineer embeds directly in your team to ship production AI in days instead of 6-month consultancy cycles.',
 
         // Forward Deployed Engineer Page (EN)
         'fde.meta.title': 'Forward Deployed Engineer Netherlands (FDE) | Hire Embedded AI Engineer — TheGenAI Amsterdam',
-        'fde.meta.desc': 'Hire a principal Forward Deployed Engineer (FDE) in the Netherlands. Embedded on-site or hybrid in Amsterdam, Rotterdam, Utrecht & Eindhoven to ship production AI systems, integrate legacy codebases, and deliver measurable ROI in days.',
+        'fde.meta.desc': 'Hire a principal Forward Deployed AI Engineer (FDE) in the Netherlands (€9,000/week). Embedded on-site or hybrid in Amsterdam, Rotterdam, Utrecht & Eindhoven for Anthropic Claude, Gemini & OpenAI production systems.',
         'fde.breadcrumb': 'Forward Deployed Engineer',
-        'fde.hero.kicker': 'Forward Deployed Engineering • Netherlands',
+        'fde.hero.kicker': 'Forward Deployed AI Engineering • Netherlands',
         'fde.hero.title': 'Forward Deployed Engineer in the Netherlands',
-        'fde.hero.subtitle': 'Stop waiting 6 months for consultants to write slide decks or recruiters to fill senior AI roles. Embed a principal Forward Deployed Engineer (FDE) directly inside your Dutch engineering team to connect AI to your real systems and ship production software in days.',
+        'fde.hero.subtitle': 'Stop waiting 6 months for consultants to write slide decks or recruiters to fill senior AI roles. Embed a principal Forward Deployed AI Engineer (FDE) directly inside your Dutch engineering team to connect AI to your real systems and ship production software in days.',
         'fde.hero.cta_primary': 'Book an FDE Discovery Call',
         'fde.hero.cta_secondary': 'View Engagement Models',
         'fde.hero.cta_guide': 'What is an FDE? Read Guide',
@@ -337,7 +341,7 @@ const translations = {
         'fde.table.r4c3': 'Often isolated PoC sandboxes',
         'fde.table.r4c4': 'Slow internal ramp-up',
         'fde.table.r5c1': 'Commitment & Risk',
-        'fde.table.r5c2': 'Start with a 1-week €5,500 sprint',
+        'fde.table.r5c2': 'Start with a 1-day PoV (€2,900) or 1-week FDE Sprint (€9,000)',
         'fde.table.r5c3': '€50k–€200k+ locked SOW',
         'fde.table.r5c4': 'Fixed payroll + Dutch employment lock-in',
         'fde.process.title': 'How Forward Deployed Engineering Works',
@@ -352,49 +356,50 @@ const translations = {
         'fde.step3.title': 'Production Hardening & Team Transfer',
         'fde.step3.desc': 'We add automated tests, LLM evals, logging, EU AI Act guardrails, and AGENTS.md / llms.txt documentation so your internal engineers can run and extend everything independently.',
         'fde.pricing.title': 'Transparent Engagement Models',
-        'fde.pricing.subtitle': 'Start with a low-risk 1-week Field Sprint or embed a dedicated Forward Deployed Engineer into your Dutch team.',
-        'fde.plan1.name': 'FDE Field Sprint',
-        'fde.plan1.sub': 'Prove production value in 5 working days',
-        'fde.plan1.period': 'Fixed • 100% credited toward monthly retainer',
-        'fde.plan1.f1': '5 days embedded (on-site NL or hybrid)',
-        'fde.plan1.f2': '1 working AI integration shipped to your repo/VPC',
-        'fde.plan1.f3': 'Architecture blueprint & bottleneck audit',
+        'fde.pricing.subtitle': 'Validate in a 1-day Proof-of-Value Sprint or embed a principal Forward Deployed Engineer by the week.',
+        'fde.plan1.name': '8-Hour PoV Entry Sprint',
+        'fde.plan1.sub': 'Validate your core AI workflow in 1 working day',
+        'fde.plan1.period': 'Fixed • Complete working prototype & Git repo',
+        'fde.plan1.f1': '1 working day focused on your highest-ROI feature',
+        'fde.plan1.f2': 'Proven on live Dutch platforms (Kerntest.nl, WhereToInvest.nl)',
+        'fde.plan1.f3': 'Optional 5-day Production Hardening (€4,750)',
         'fde.plan1.f4': '100% client source code & IP ownership',
-        'fde.plan.cta': 'Book Field Sprint',
+        'fde.plan.cta': 'Book 8-Hour PoV Sprint',
         'fde.plan2.badge': 'Most Popular',
-        'fde.plan2.name': 'Part-Time Embedded FDE',
-        'fde.plan2.sub': '2–3 days/week embedded alongside your devs',
-        'fde.plan2.period': 'Per month • Flexible quarterly or monthly rolling',
-        'fde.plan2.f1': 'Principal FDE embedded in Slack, standups & CI/CD',
-        'fde.plan2.f2': 'End-to-end RAG, agents & legacy API integrations',
-        'fde.plan2.f3': 'Automated evals, testing & EU AI Act compliance',
-        'fde.plan2.f4': 'Hands-on pair programming & team upskilling',
-        'fde.plan.cta2': 'Request Embedded FDE',
-        'fde.plan3.name': 'Full-Time Dedicated FDE',
-        'fde.plan3.sub': 'Full-capacity embedded AI engineering',
-        'fde.plan3.period': 'Per month • Priority on-site Randstad coverage',
-        'fde.plan3.f1': 'Full-time dedicated principal builder in your org',
-        'fde.plan3.f2': 'Multi-system AI transformation & legacy modernization',
-        'fde.plan3.f3': 'Direct executive & customer stakeholder workshops',
-        'fde.plan3.f4': 'Full production hardening & clean team handover',
-        'fde.plan.cta3': 'Discuss Dedicated FDE',
+        'fde.plan2.name': '1-Week FDE Field Sprint',
+        'fde.plan2.sub': 'Principal FDE embedded inside your team & stack',
+        'fde.plan2.period': 'Per week • Fixed weekly scope, zero long-term lock-in',
+        'fde.plan2.f1': '5 days embedded (on-site Amsterdam/Randstad or hybrid)',
+        'fde.plan2.f2': 'Production RAG, Claude/Gemini agents & legacy API wiring',
+        'fde.plan2.f3': 'Deployed inside your private AWS, Azure, or GCP VPC',
+        'fde.plan2.f4': 'Automated evals, EU AI Act logs & pair programming',
+        'fde.plan.cta2': 'Book 1-Week FDE Sprint',
+        'fde.plan3.name': 'Ongoing Embedded FDE',
+        'fde.plan3.sub': 'Multi-week transformation & legacy modernization',
+        'fde.plan3.period': 'Flexible weekly cadence (2–5 days/week) • Priority NL on-site',
+        'fde.plan3.f1': 'Dedicated principal AI architect in Slack, standups & CI/CD',
+        'fde.plan3.f2': 'Multi-system ERP/SQL integration & Strangler Fig maps',
+        'fde.plan3.f3': 'AGENTS.md context layers & internal developer upskilling',
+        'fde.plan3.f4': 'Full production hardening & zero-dependency handover',
+        'fde.plan.cta3': 'Discuss Embedded Retainer',
         'fde.nl.title': 'On-Site & Hybrid Across the Netherlands',
         'fde.nl.desc': 'Headquartered in Amsterdam (KVK 42019613), TheGenAI deploys Forward Deployed Engineers on-site across the Randstad and Dutch tech hubs — and remotely across Europe. Whether you are a FinTech in Amsterdam, a logistics enterprise in Rotterdam, a SaaS scale-up in Utrecht, or a high-tech firm in Eindhoven, we embed where your team works.',
         'fde.faq.title': 'Forward Deployed Engineer — FAQ',
-        'fde.faq.q1': 'What is a Forward Deployed Engineer (FDE)?',
-        'fde.faq.a1': 'A Forward Deployed Engineer (pioneered by Palantir and adopted by OpenAI and Anthropic) is a senior software and AI engineer who embeds directly inside a client\'s team. Unlike consultants who deliver slide decks, an FDE integrates AI into your real systems and ships production code.',
+        'fde.faq.q1': 'What is the meaning of a Forward Deployed Engineer (FDE)?',
+        'fde.faq.a1': 'A Forward Deployed Engineer (pioneered by Palantir and scaled by OpenAI and Anthropic) is a senior software and AI engineer who embeds directly inside a client\'s team. Unlike AI consultants who deliver slide decks or freelancers who wait on Jira tickets, an FDE diagnoses the business bottleneck, integrates AI into real legacy systems, and ships production code.',
         'fde.faq.q2': 'Can I hire a Forward Deployed Engineer on-site in the Netherlands?',
         'fde.faq.a2': 'Yes. We are based in Amsterdam and work on-site or hybrid across Amsterdam, Rotterdam, Utrecht, Eindhoven, and The Hague, as well as remote across the EU.',
-        'fde.faq.q3': 'What tech stacks and AI models do you work with?',
-        'fde.faq.a3': 'We work inside your existing stack (Python, TypeScript/Node.js, Go, Java, .NET, PostgreSQL, Kubernetes) and deploy private or frontier models (OpenAI, Anthropic Claude, Google Gemini, open-weights on Azure/AWS Bedrock/GCP Vertex) inside your VPC.',
+        'fde.faq.q3': 'How do you implement Anthropic Claude, Gemini, and OpenAI Forward Deployed workflows?',
+        'fde.faq.a3': 'We deploy Anthropic Claude (including Claude Code / Agent SDK workflows), Google Gemini / Antigravity, OpenAI, and open-weights models directly inside your private AWS Bedrock, Azure, or GCP Vertex VPC — complete with AGENTS.md codebase rules, deterministic tool guardrails, and automated evaluation suites.',
         'fde.faq.q4': 'How do you ensure GDPR and EU AI Act compliance?',
         'fde.faq.a4': 'All deployments run in your private EU VPC or on-premise with zero data retention and zero training on your proprietary data. We build audit logging, PII redaction, and EU AI Act compliance from day one.',
         'fde.faq.q5': 'Who owns the code and IP?',
         'fde.faq.a5': 'You do — 100%. All custom code, pipelines, prompts, and documentation are committed directly to your repositories with zero vendor lock-in.',
         'fde.cta.title': 'Ready to Embed a Forward Deployed Engineer?',
-        'fde.cta.desc': 'Tell us about your AI bottleneck or legacy integration challenge. Start with a 1-week Field Sprint (€5,500, 100% credited toward a retainer) or book a 30-minute technical intake directly with Dima Kalachniuk.',
+        'fde.cta.desc': 'Tell us about your AI bottleneck or legacy integration challenge. Start with an 8-hour PoV Sprint (€2,900 fixed), a 1-week FDE Field Sprint (€9,000/week), or book a 30-minute technical intake directly with Dima Kalachniuk.',
         'fde.cta.btn': 'Schedule Your Intake Call',
 
+        'footer.services.enterprise': 'Enterprise AI & Custom AI',
         'footer.services.fde': 'Forward Deployed Engineer',
         'footer.services.legacy': 'Legacy Codebase Intelligence',
         'footer.services.readiness': 'AI Readiness Scan',
@@ -535,12 +540,12 @@ const translations = {
     },
     nl: {
         // Meta tags
-        'page-title': 'TheGenAI — AI Die Uw Engineeringteam Daadwerkelijk Kan Beheren | Nederland',
-        'page-description': 'AI die uw engineeringteam daadwerkelijk kan beheren. Legacy codebase intelligence, 8-uurs proof-of-value sprints en praktijkgerichte developer training voor Nederlandse softwarebedrijven.',
-        'og-title': 'TheGenAI — AI Die Uw Engineeringteam Daadwerkelijk Kan Beheren | Nederland',
-        'og-description': 'AI die uw engineeringteam daadwerkelijk kan beheren. Legacy codebase intelligence, 8-uurs proof-of-value sprints en praktijkgerichte developer training voor Nederlandse softwarebedrijven.',
-        'twitter-title': 'TheGenAI — AI Die Uw Engineeringteam Daadwerkelijk Kan Beheren | Nederland',
-        'twitter-description': 'AI die uw engineeringteam daadwerkelijk kan beheren. Legacy codebase intelligence, 8-uurs proof-of-value sprints en praktijkgerichte developer training voor Nederlandse softwarebedrijven.',
+        'page-title': 'TheGenAI Nederland — Enterprise AI Engineering, Maatwerk AI Bureau & Forward Deployed Engineers | Amsterdam',
+        'page-description': 'Enterprise AI engineering en maatwerk AI-partner in Amsterdam. AI laten maken, AI-agents laten bouwen, een ervaren AI specialist / Forward Deployed Engineer inhuren of legacy software moderniseren.',
+        'og-title': 'TheGenAI Nederland — Enterprise AI Engineering, Maatwerk AI & Forward Deployed Engineers',
+        'og-description': 'AI die uw engineeringteam daadwerkelijk kan beheren. Embedded Forward Deployed AI Engineers, AI-agents op maat, legacy codebase intelligence en 8-uurs sprints.',
+        'twitter-title': 'TheGenAI Nederland — Enterprise AI Engineering & Forward Deployed Engineers | Amsterdam',
+        'twitter-description': 'Maatwerk AI laten maken, een principal AI specialist / Forward Deployed Engineer inhuren of legacy software moderniseren in uw eigen EU-VPC.',
 
         // Navigation
         'nav.home': 'Home',
@@ -554,10 +559,11 @@ const translations = {
         'nav.cta': 'Boek een Sprint',
 
         // Hero section
-        'hero.badge': 'Onafhankelijke AI Studio • Amsterdam, Nederland',
+        'hero.badge': 'Enterprise AI Engineering & Maatwerk AI Partner • Amsterdam, Nederland',
         'hero.title': 'AI die uw engineeringteam daadwerkelijk kan <span class="hero-highlight">beheren</span>',
-        'hero.subtitle': 'Legacy codebase intelligence, <span class="hero-accent">8-uurs proof-of-value sprints</span> en praktijkgerichte developer training voor Nederlandse softwarebedrijven.',
+        'hero.subtitle': 'Embedded Forward Deployed AI Engineers, maatwerk AI-agents, legacy codebase intelligence en <span class="hero-accent">8-uurs proof-of-value sprints</span> voor Nederlandse bedrijven.',
         'hero.btn.cta': 'Boek een Sprint',
+        'hero.btn.enterprise': 'Enterprise AI',
         'hero.btn.explore': 'Ontdek Oplossingen',
         'hero.btn.portfolio': 'Bekijk Portfolio',
         'hero.trust.metric1': '50+ AI Sprints Opgeleverd',
@@ -821,18 +827,21 @@ const translations = {
         'services.fde.note': 'Embedded op locatie NL & Remote EU • 100% IP-eigendom',
         'services.fde.cta': 'Bekijk FDE Dienst',
 
-        // Blog: Forward Deployed Engineer
+        // Blog: Vergelijkingsgids & Forward Deployed Engineer
+        'blog.compare.category': 'Enterprise AI Gids • Nederland',
+        'blog.compare.title': 'AI Consultancy vs. AI Bureau vs. Forward Deployed Engineer in Nederland (Tarieven & Vergelijking 2027)',
+        'blog.compare.description': 'Hoe Nederlandse bedrijven kiezen tussen Big-4 consultancies, AI-bureaus, ZZP AI engineers en embedded Forward Deployed Engineers — inclusief vaste prijzen, EU-VPC veiligheid en IP-eigendom.',
         'blog.fde.category': 'Forward Deployed Engineering • NL',
-        'blog.fde.title': 'Wat is een Forward Deployed Engineer (FDE) — En waarom Nederlandse bedrijven hen inhuren in plaats van AI-bureaus',
+        'blog.fde.title': 'Wat is een Forward Deployed Engineer (FDE) — Betekenis, Anthropic/Claude Workflows & Waarom Bedrijven Hen Inhuren',
         'blog.fde.description': 'Ontstaan bij Palantir en groot gemaakt door OpenAI en Anthropic: een Forward Deployed Engineer werkt direct in uw team en levert binnen dagen productie-AI in plaats van maandenlange adviestrajecten.',
 
         // Forward Deployed Engineer Pagina (NL)
         'fde.meta.title': 'Forward Deployed Engineer Nederland (FDE) | Embedded AI Engineer Inhuren — TheGenAI Amsterdam',
-        'fde.meta.desc': 'Huur een ervaren Forward Deployed Engineer (FDE) in Nederland in. Op locatie of hybride in Amsterdam, Rotterdam, Utrecht & Eindhoven om productie-AI te bouwen, legacy-systemen te koppelen en binnen dagen ROI te leveren.',
+        'fde.meta.desc': 'Huur een ervaren Forward Deployed AI Engineer (FDE) in Nederland in (€9.000/week). Op locatie of hybride in Amsterdam, Rotterdam, Utrecht & Eindhoven voor Anthropic Claude, Gemini & OpenAI productie-AI.',
         'fde.breadcrumb': 'Forward Deployed Engineer',
-        'fde.hero.kicker': 'Forward Deployed Engineering • Nederland',
+        'fde.hero.kicker': 'Forward Deployed AI Engineering • Nederland',
         'fde.hero.title': 'Forward Deployed Engineer in Nederland',
-        'fde.hero.subtitle': 'Wacht geen 6 maanden op consultants met dikke rapporten of recruiters die senior AI-rollen niet ingevuld krijgen. Zet een ervaren Forward Deployed Engineer (FDE) direct in uw Nederlandse engineeringteam en breng AI binnen dagen naar productie.',
+        'fde.hero.subtitle': 'Wacht geen 6 maanden op consultants met dikke rapporten of recruiters die senior AI-rollen niet ingevuld krijgen. Zet een ervaren Forward Deployed AI Engineer (FDE) direct in uw Nederlandse engineeringteam en breng AI binnen dagen naar productie.',
         'fde.hero.cta_primary': 'Plan een FDE Kennismaking',
         'fde.hero.cta_secondary': 'Bekijk Samenwerkingsvormen',
         'fde.hero.cta_guide': 'Wat is een FDE? Lees Gids',
@@ -870,7 +879,7 @@ const translations = {
         'fde.table.r4c3': 'Vaak geïsoleerde PoC-sandboxes',
         'fde.table.r4c4': 'Trage interne opstart',
         'fde.table.r5c1': 'Risico & Commitment',
-        'fde.table.r5c2': 'Start met 1-week sprint à €5.500',
+        'fde.table.r5c2': 'Start met 1-daagse PoV (€2.900) of 1-week FDE Sprint (€9.000)',
         'fde.table.r5c3': '€50k–€200k+ vast contract',
         'fde.table.r5c4': 'Vaste loonkosten & arbeidsrechtelijk risico',
         'fde.process.title': 'Hoe Forward Deployed Engineering Werkt',
@@ -885,49 +894,50 @@ const translations = {
         'fde.step3.title': 'Production Hardening & Overdracht',
         'fde.step3.desc': 'We voegen geautomatiseerde tests, LLM-evals, logging, EU AI Act-waarborgen en AGENTS.md / llms.txt documentatie toe zodat uw eigen team alles zelfstandig kan beheren.',
         'fde.pricing.title': 'Transparante Samenwerkingsvormen',
-        'fde.pricing.subtitle': 'Start laagdrempelig met een 1-week Field Sprint of haal direct een vaste Forward Deployed Engineer in huis.',
-        'fde.plan1.name': 'FDE Field Sprint',
-        'fde.plan1.sub': 'Bewijs productiewaarde in 5 werkdagen',
-        'fde.plan1.period': 'Vast bedrag • 100% verrekend bij maandretainer',
-        'fde.plan1.f1': '5 dagen embedded (op locatie NL of hybride)',
-        'fde.plan1.f2': '1 werkende AI-integratie in uw repo/VPC',
-        'fde.plan1.f3': 'Architectuurplan & knelpuntanalyse',
+        'fde.pricing.subtitle': 'Valideer in een 1-daagse Proof-of-Value Sprint of zet een principal Forward Deployed Engineer per week in.',
+        'fde.plan1.name': '8-Uurs PoV Instapsprint',
+        'fde.plan1.sub': 'Valideer uw kern-AI-workflow in 1 werkdag',
+        'fde.plan1.period': 'Vast • Werkend prototype & volledige Git-repo',
+        'fde.plan1.f1': '1 werkdag gericht op uw functie met hoogste ROI',
+        'fde.plan1.f2': 'Bewezen op live platforms (Kerntest.nl, WhereToInvest.nl)',
+        'fde.plan1.f3': 'Optioneel 5 dagen Production Hardening (€4.750)',
         'fde.plan1.f4': '100% eigendom van code en IP',
-        'fde.plan.cta': 'Boek Field Sprint',
+        'fde.plan.cta': 'Boek 8-Uurs Sprint',
         'fde.plan2.badge': 'Meest Gekozen',
-        'fde.plan2.name': 'Part-Time Embedded FDE',
-        'fde.plan2.sub': '2–3 dagen/week naast uw eigen developers',
-        'fde.plan2.period': 'Per maand • Flexibel maandelijks of per kwartaal',
-        'fde.plan2.f1': 'Principal FDE in uw Slack, stand-ups & CI/CD',
-        'fde.plan2.f2': 'End-to-end RAG, agents & legacy API-koppelingen',
-        'fde.plan2.f3': 'Geautomatiseerde evals, tests & EU AI Act compliance',
-        'fde.plan2.f4': 'Hands-on pair programming & kennisoverdracht',
-        'fde.plan.cta2': 'Vraag Embedded FDE Aan',
-        'fde.plan3.name': 'Full-Time Dedicated FDE',
-        'fde.plan3.sub': 'Volledige capaciteit embedded AI-engineering',
-        'fde.plan3.period': 'Per maand • Prioriteit op locatie in de Randstad',
-        'fde.plan3.f1': 'Full-time toegewijde principal builder in uw team',
-        'fde.plan3.f2': 'AI-transformatie & legacy-modernisering over meerdere systemen',
-        'fde.plan3.f3': 'Directe workshops met directie en eindgebruikers',
-        'fde.plan3.f4': 'Volledige production hardening & nette overdracht',
-        'fde.plan.cta3': 'Bespreek Dedicated FDE',
+        'fde.plan2.name': '1-Week FDE Field Sprint',
+        'fde.plan2.sub': 'Principal FDE ingebed in uw team & stack',
+        'fde.plan2.period': 'Per week • Vaste weekscope, geen lange lock-in',
+        'fde.plan2.f1': '5 dagen embedded (op locatie Amsterdam/Randstad of hybride)',
+        'fde.plan2.f2': 'Productie-RAG, Claude/Gemini agents & legacy API-koppelingen',
+        'fde.plan2.f3': 'Uitgerold binnen uw eigen AWS-, Azure- of GCP-VPC',
+        'fde.plan2.f4': 'Geautomatiseerde evals, EU AI Act logs & pair programming',
+        'fde.plan.cta2': 'Boek 1-Week FDE Sprint',
+        'fde.plan3.name': 'Doorlopende Embedded FDE',
+        'fde.plan3.sub': 'Meerweekse transformatie & legacy-modernisering',
+        'fde.plan3.period': 'Flexibel weekritme (2–5 dagen/week) • Prioriteit NL op locatie',
+        'fde.plan3.f1': 'Toegewijde principal AI-architect in Slack, stand-ups & CI/CD',
+        'fde.plan3.f2': 'ERP/SQL-integratie over meerdere systemen & Strangler Fig maps',
+        'fde.plan3.f3': 'AGENTS.md context-lagen & training voor uw eigen developers',
+        'fde.plan3.f4': 'Volledige production hardening & overdracht zonder afhankelijkheid',
+        'fde.plan.cta3': 'Bespreek Embedded Traject',
         'fde.nl.title': 'Op Locatie & Hybride in Heel Nederland',
         'fde.nl.desc': 'Vanuit ons hoofdkantoor in Amsterdam (KVK 42019613) zet TheGenAI Forward Deployed Engineers in door de hele Randstad en Nederlandse tech-hubs — én remote in heel Europa. Of u nu een FinTech in Amsterdam bent, een logistiek bedrijf in Rotterdam, een SaaS scale-up in Utrecht of een hightech-speler in Eindhoven: wij werken waar uw team zit.',
         'fde.faq.title': 'Forward Deployed Engineer — Veelgestelde Vragen',
-        'fde.faq.q1': 'Wat is een Forward Deployed Engineer (FDE)?',
-        'fde.faq.a1': 'Een Forward Deployed Engineer (ontstaan bij Palantir en omarmd door OpenAI en Anthropic) is een senior software- en AI-engineer die direct meedraait in het team van de klant. In plaats van adviesrapporten te schrijven, koppelt een FDE AI aan uw echte systemen en levert hij werkende productiecode op.',
+        'fde.faq.q1': 'Wat betekent Forward Deployed Engineer (FDE) precies?',
+        'fde.faq.a1': 'Een Forward Deployed Engineer (ontstaan bij Palantir en opgeschaald door OpenAI en Anthropic) is een senior software- en AI-engineer die direct meedraait in het team van de klant. In plaats van adviesrapporten te schrijven of op losse Jira-tickets te wachten, analyseert een FDE het bedrijfsproces, koppelt AI aan uw echte systemen en levert werkende productiecode op.',
         'fde.faq.q2': 'Kan ik een Forward Deployed Engineer op locatie in Nederland inhuren?',
         'fde.faq.a2': 'Ja. Wij zijn gevestigd in Amsterdam en werken op locatie of hybride in Amsterdam, Rotterdam, Utrecht, Eindhoven en Den Haag, en remote door heel Europa.',
-        'fde.faq.q3': 'Met welke tech stacks en AI-modellen werken jullie?',
-        'fde.faq.a3': 'Wij werken binnen uw bestaande stack (Python, TypeScript/Node.js, Go, Java, .NET, PostgreSQL, Kubernetes) en deployen modellen (OpenAI, Anthropic Claude, Google Gemini, open-weights via Azure/AWS Bedrock/GCP Vertex) veilig binnen uw eigen VPC.',
+        'fde.faq.q3': 'Hoe implementeren jullie Anthropic Claude, Gemini en OpenAI Forward Deployed workflows?',
+        'fde.faq.a3': 'Wij deployen Anthropic Claude (inclusief Claude Code / Agent SDK workflows), Google Gemini / Antigravity, OpenAI en open-weights modellen veilig binnen uw eigen AWS Bedrock-, Azure- of GCP Vertex-VPC — inclusief AGENTS.md codebase-regels, deterministische guardrails en geautomatiseerde evaluaties.',
         'fde.faq.q4': 'Hoe borgen jullie AVG (GDPR) en EU AI Act compliance?',
         'fde.faq.a4': 'Alle oplossingen draaien in uw eigen EU-VPC of on-premise met zero data retention en zonder training op uw bedrijfsdata. Audit logging, PII-maskering en EU AI Act-compliance worden vanaf dag één ingebouwd.',
         'fde.faq.q5': 'Wie is eigenaar van de broncode en het IP?',
         'fde.faq.a5': 'U — voor 100%. Alle code, pipelines, prompts en documentatie worden direct in uw eigen repositories opgeslagen zonder enige vendor lock-in.',
         'fde.cta.title': 'Klaar om een Forward Deployed Engineer in te zetten?',
-        'fde.cta.desc': 'Vertel ons over uw AI-uitdaging of legacy-koppeling. Start met een 1-week Field Sprint (€5.500, 100% verrekend bij een retainer) of plan direct een technisch kennismakingsgesprek van 30 minuten met Dima Kalachniuk.',
+        'fde.cta.desc': 'Vertel ons over uw AI-uitdaging of legacy-koppeling. Start met een 8-uurs PoV Sprint (€2.900 vast), een 1-week FDE Field Sprint (€9.000/week) of plan een technisch kennismakingsgesprek van 30 minuten met Dima Kalachniuk.',
         'fde.cta.btn': 'Plan Uw Kennismakingsgesprek',
 
+        'footer.services.enterprise': 'Enterprise AI & Maatwerk AI',
         'footer.services.fde': 'Forward Deployed Engineer',
         'footer.services.legacy': 'Legacy Codebase Intelligence',
         'footer.services.readiness': 'AI Readiness Scan',
@@ -1071,42 +1081,83 @@ const translations = {
 // Language detection and translation system
 class TranslationManager {
     constructor() {
+        this.isStaticPage = document.documentElement.hasAttribute('data-static-lang');
         this.currentLanguage = this.detectLanguage();
         this.init();
     }
 
     detectLanguage() {
-        // Check URL parameter first
+        // Explicit static-language routes (/nl/* or data-static-lang) keep their server HTML language for crawlers
+        const staticLang = document.documentElement.getAttribute('data-static-lang');
+        if (staticLang && translations[staticLang]) {
+            return staticLang;
+        }
+        if (window.location.pathname === '/nl' || window.location.pathname.startsWith('/nl/')) {
+            return 'nl';
+        }
+
+        // Check URL parameter
         const urlParams = new URLSearchParams(window.location.search);
         const urlLang = urlParams.get('lang');
         if (urlLang && translations[urlLang]) {
             return urlLang;
         }
 
-        // Check browser language
-        const browserLang = navigator.language || navigator.userLanguage;
+        // Check stored user preference before browser locale when on dynamic pages
+        const savedLang = localStorage.getItem('thegenai-language');
+        if (savedLang && translations[savedLang] && !this.getStaticAlternatePath('nl')) {
+            return savedLang;
+        }
+
+        // Default dynamic pages with a static /nl/ counterpart to English HTML so canonical EN isn't overwritten;
+        // fallback to browser language on legacy single-URL pages
+        if (this.getStaticAlternatePath('nl')) {
+            return 'en';
+        }
+
+        const browserLang = navigator.language || navigator.userLanguage || 'en';
         if (browserLang.startsWith('nl')) {
             return 'nl';
         }
 
-        // Default to English
         return 'en';
     }
 
+    getStaticAlternatePath(targetLang) {
+        const altLink = document.querySelector(`link[rel="alternate"][hreflang="${targetLang}"]`);
+        if (!altLink) return null;
+        const rawHref = altLink.getAttribute('href');
+        if (!rawHref || rawHref.includes('?lang=')) return null;
+        try {
+            const parsed = new URL(rawHref, window.location.origin);
+            const currentPath = window.location.pathname.replace(/index\.html$/, '');
+            const targetPath = parsed.pathname.replace(/index\.html$/, '');
+            if (targetPath && targetPath !== currentPath) {
+                return parsed.pathname;
+            }
+        } catch (e) {
+            return null;
+        }
+        return null;
+    }
+
     init() {
-        this.applyLanguage(this.currentLanguage);
-        this.updateMetaTags();
-        this.updateStructuredData();
+        if (!this.isStaticPage) {
+            this.applyLanguage(this.currentLanguage);
+            this.updateMetaTags();
+            this.updateStructuredData();
+        }
         this.addLanguageToggle();
     }
 
     applyLanguage(lang) {
         this.currentLanguage = lang;
 
-        // Update HTML lang attribute
-        document.getElementById('html-lang').setAttribute('lang', lang);
+        const htmlEl = document.getElementById('html-lang') || document.documentElement;
+        if (htmlEl) {
+            htmlEl.setAttribute('lang', lang);
+        }
 
-        // Update all translatable elements
         const elements = document.querySelectorAll('[data-translate]');
         elements.forEach(element => {
             const key = element.getAttribute('data-translate');
@@ -1119,7 +1170,6 @@ class TranslationManager {
             }
         });
 
-        // Update placeholder attributes
         const inputs = document.querySelectorAll('input[data-translate], textarea[data-translate]');
         inputs.forEach(input => {
             const key = input.getAttribute('data-translate');
@@ -1128,14 +1178,12 @@ class TranslationManager {
             }
         });
 
-        // Store language preference
         localStorage.setItem('thegenai-language', lang);
     }
 
     updateMetaTags() {
         const lang = this.currentLanguage;
 
-        // Update page title only if it has data-translate attribute
         const titleEl = document.getElementById('page-title');
         if (titleEl && titleEl.hasAttribute('data-translate')) {
             const key = titleEl.getAttribute('data-translate');
@@ -1145,7 +1193,6 @@ class TranslationManager {
             }
         }
 
-        // Update meta description
         const descEl = document.getElementById('page-description');
         if (descEl && descEl.hasAttribute('data-translate')) {
             const key = descEl.getAttribute('data-translate');
@@ -1154,7 +1201,6 @@ class TranslationManager {
             }
         }
 
-        // Update Open Graph tags
         const ogTitleEl = document.getElementById('og-title');
         if (ogTitleEl && ogTitleEl.hasAttribute('data-translate')) {
             const key = ogTitleEl.getAttribute('data-translate');
@@ -1171,7 +1217,6 @@ class TranslationManager {
             }
         }
 
-        // Update Twitter tags
         const twitterTitleEl = document.getElementById('twitter-title');
         if (twitterTitleEl && twitterTitleEl.hasAttribute('data-translate')) {
             const key = twitterTitleEl.getAttribute('data-translate');
@@ -1188,13 +1233,11 @@ class TranslationManager {
             }
         }
 
-        // Update language meta tag
         const languageMeta = document.querySelector('meta[name="language"]');
         if (languageMeta) {
             languageMeta.setAttribute('content', lang);
         }
 
-        // Update Open Graph locale
         const ogLocale = document.querySelector('meta[property="og:locale"]');
         if (ogLocale) {
             ogLocale.setAttribute('content', lang === 'nl' ? 'nl_NL' : 'en_US');
@@ -1205,12 +1248,16 @@ class TranslationManager {
         const lang = this.currentLanguage;
         const structuredData = document.getElementById('structured-data');
 
-        if (structuredData) {
-            const data = JSON.parse(structuredData.textContent);
-            data.description = translations[lang]['page-description'];
-
-            // Update structured data with translated content
-            structuredData.textContent = JSON.stringify(data);
+        if (structuredData && !this.isStaticPage) {
+            try {
+                const data = JSON.parse(structuredData.textContent);
+                if (!Array.isArray(data)) {
+                    data.description = translations[lang]['page-description'];
+                    structuredData.textContent = JSON.stringify(data);
+                }
+            } catch (e) {
+                // Keep valid static JSON-LD intact
+            }
         }
     }
 
@@ -1219,41 +1266,43 @@ class TranslationManager {
         if (!toggle) return;
 
         toggle.innerHTML = this.currentLanguage === 'nl' ? 'EN' : 'NL';
-        toggle.title = this.currentLanguage === 'nl' ? 'Switch to English' : 'Schakel naar Nederlands';
+        toggle.setAttribute('aria-label', this.currentLanguage === 'nl' ? 'Switch to English' : 'Schakel naar Nederlands');
 
         toggle.addEventListener('click', () => {
             const newLang = this.currentLanguage === 'nl' ? 'en' : 'nl';
+            const staticTarget = this.getStaticAlternatePath(newLang);
+            if (staticTarget) {
+                localStorage.setItem('thegenai-language', newLang);
+                window.location.href = staticTarget;
+                return;
+            }
             this.switchLanguage(newLang);
         });
     }
 
     switchLanguage(lang) {
-        // Update URL without page reload
+        const prevLang = this.currentLanguage;
         const url = new URL(window.location);
         url.searchParams.set('lang', lang);
         window.history.pushState({}, '', url);
 
-        // Apply new language
         this.applyLanguage(lang);
         this.updateMetaTags();
         this.updateStructuredData();
 
-        // Update language toggle
         const toggle = document.getElementById('header-lang-toggle');
         if (toggle) {
             toggle.innerHTML = lang === 'nl' ? 'EN' : 'NL';
-            toggle.title = lang === 'nl' ? 'Switch to English' : 'Schakel naar Nederlands';
+            toggle.setAttribute('aria-label', lang === 'nl' ? 'Switch to English' : 'Schakel naar Nederlands');
         }
 
-        // Show notification
         this.showLanguageNotification(lang);
 
-        // Track language change with Umami
         if (typeof window.umami !== 'undefined') {
             try {
                 window.umami.track('language_change', {
                     new_language: lang,
-                    previous_language: this.currentLanguage
+                    previous_language: prevLang
                 });
             } catch (error) {
                 // Analytics tracking failed silently
@@ -1267,18 +1316,15 @@ class TranslationManager {
     }
 
     showNotification(message) {
-        // Remove existing notifications
         const existingNotification = document.querySelector('.language-notification');
         if (existingNotification) {
             existingNotification.remove();
         }
 
-        // Create notification element
         const notification = document.createElement('div');
         notification.className = 'language-notification';
         notification.textContent = message;
 
-        // Add styles
         notification.style.cssText = `
             position: fixed;
             top: 120px;
@@ -1298,12 +1344,10 @@ class TranslationManager {
 
         document.body.appendChild(notification);
 
-        // Animate in
         setTimeout(() => {
             notification.style.transform = 'translateX(0)';
         }, 100);
 
-        // Auto remove after 3 seconds
         setTimeout(() => {
             notification.style.transform = 'translateX(100%)';
             setTimeout(() => {
@@ -1315,16 +1359,14 @@ class TranslationManager {
     }
 }
 
-// Initialize translation system when DOM is loaded
 document.addEventListener('DOMContentLoaded', () => {
-    new TranslationManager();
+    window.translationManager = new TranslationManager();
 });
 
-// Handle browser back/forward navigation
 window.addEventListener('popstate', () => {
     const urlParams = new URLSearchParams(window.location.search);
     const lang = urlParams.get('lang') || 'en';
-    if (window.translationManager) {
+    if (window.translationManager && !window.translationManager.isStaticPage) {
         window.translationManager.applyLanguage(lang);
     }
 });

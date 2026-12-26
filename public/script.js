@@ -24,10 +24,13 @@ document.querySelectorAll('a[href^="#"], a[href^="/#"]').forEach(anchor => {
         const hash = rawHref.startsWith('/#') ? rawHref.substring(1) : rawHref;
         if (!hash.startsWith('#')) return;
 
-        // Check if current page is the homepage
-        const isHomePage = window.location.pathname === '/' || 
-                           window.location.pathname.endsWith('/index.html') ||
-                           (window.location.protocol === 'file:' && window.location.pathname.endsWith('index.html'));
+        // Check if current page is the EN or NL homepage
+        const path = window.location.pathname;
+        const isHomePage = path === '/' ||
+                           path === '/nl' ||
+                           path === '/nl/' ||
+                           path.endsWith('/index.html') ||
+                           (window.location.protocol === 'file:' && path.endsWith('index.html'));
 
         if (isHomePage) {
             const target = document.querySelector(hash);
@@ -44,11 +47,20 @@ document.querySelectorAll('a[href^="#"], a[href^="/#"]').forEach(anchor => {
                 return;
             }
         } else {
-            // On a subpage (e.g. /privacy/ or /blog/), if clicking a hash-only link, route to /#hash
+            // On a subpage, if clicking a hash-only link without an in-page target, route to /#hash (or /nl/#hash)
+            const inPageTarget = document.querySelector(hash);
+            if (inPageTarget && rawHref.startsWith('#')) {
+                e.preventDefault();
+                e.stopPropagation();
+                const offsetTop = inPageTarget.getBoundingClientRect().top + window.pageYOffset - 60;
+                window.scrollTo({ top: offsetTop, behavior: 'smooth' });
+                return;
+            }
             if (rawHref.startsWith('#')) {
                 e.preventDefault();
                 e.stopPropagation();
-                window.location.href = '/' + hash;
+                const homePrefix = path.startsWith('/nl/') ? '/nl/' : '/';
+                window.location.href = homePrefix + hash;
             }
         }
     });
